@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --seafoam: #a8c5b8;
+  --seafoam-light: #d4e8e0;
+  --seafoam-dark: #6fa898;
+  --beige: #f5f0e8;
+  --beige-dark: #e8e0d0;
+  --green-light: #e8f4ee;
+  --coral: #c47a5a;
+  --coral-light: #e8a882;
+}
+
+body {
+  font-family: 'Georgia', serif;
+  background-color: var(--beige);
+  color: #2d2d2d;
+}
+
+.font-sans {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
